@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spec Compass · QA workspace</title><link href="./style.css" rel="stylesheet"><script type="module" src="./app.mjs"></script></head>
+<body>
+<header><strong><span class="mark">✳</span> Spec Compass</strong><span class="badge">● &nbsp; Browser retrieval</span></header>
+<main>
+<aside><h2>Library</h2><p id="count"></p><div id="files"></div>
+<input type="file" id="upload" accept=".md,.txt" multiple hidden>
+<button id="add">＋ Load documents</button><button id="reset">Restore example</button>
+<p id="notice" role="status">Markdown or text · 1 MB total<br>Retrieval runs in this tab.</p></aside>
+<section><small>01 &nbsp; / &nbsp; REQUIREMENTS</small><h1>Ask your specs.</h1>
+<form><label for="query">Question</label>
+<div class="search"><input id="query" autocomplete="off" required maxlength="300" value="How long does a refund take?"><button class="primary">Ask ↗</button></div></form>
+<div id="samples"><button>Refund timing</button><button>Login attempts</button><button>CSV export</button></div>
+<article><small id="mode">SOURCE EXCERPTS</small><div id="answer" role="status"></div><button id="model" hidden>Generate with local Ollama</button><p id="error" role="alert"></p></article>
+<div class="row"><h2>Evidence</h2><button id="save">Download report ↓</button></div>
+<div id="evidence"></div>
+</section></main></body></html>

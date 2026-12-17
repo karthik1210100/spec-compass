@@ -1,0 +1,9 @@
+{
+ "base":"http://127.0.0.1:4180",
+ "cases":[
+  {"name":"Open refund evidence","steps":[["expect","#answer","5–7 business days"],["click","summary"],["expect","details p","approval is recorded"]]},
+  {"name":"Switch topic","steps":[["click","#samples button:nth-child(2)"],["expect","#answer","fifteen minutes"],["expect","summary","accounts.md"]]},
+  {"name":"No evidence","steps":[["fill","#query","lunar orbit"],["press","#query","Enter"],["expect","#answer","No matching evidence"],["hidden","details"]]},
+  {"name":"CSV access","steps":[["click","#samples button:last-child"],["expect","#answer","10,000 rows"]]}
+ ]
+}

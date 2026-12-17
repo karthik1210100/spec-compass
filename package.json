@@ -1,0 +1,1 @@
+{"name":"spec-compass","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.mjs","start":"node server.mjs","qa":"node skills/qa-journeys/scripts/run.mjs tests/journeys.json"},"devDependencies":{"playwright":"^1.66.0"}}
